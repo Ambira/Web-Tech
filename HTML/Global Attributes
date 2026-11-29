@@ -1,0 +1,9 @@
+Global Attributes:
+
+-id
+example:
+<p id='paragraph'>lorem ...</p>
+
+-class
+Example:
+<h2>

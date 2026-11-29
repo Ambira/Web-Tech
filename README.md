@@ -14,3 +14,10 @@ A webpage showing your daily routine in an organized format.
 
 Third class internal and external linking + assignment for a basic webpage
 Fourth class formatting tags and unordered and ordered lists.
+
+
+What is void element no separate closing tag -> self closing
+
+Sun-29 Nov, 2026
+used caption in table
+then images tag where we used em and defined height widhth and also alt text
