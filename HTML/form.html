@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <h2>Student Registration form</h2>
+    <form action="">
+        <label for="fullName">Name</label>
+        <input type="text" 
+        placeholder="Enter your name" 
+        name="FullName" 
+        id="fullName"
+        value="Ambira Pradhan"
+        minlength="3"
+        maxlength="15"
+        required
+        />
+        </br>
+        </br>
+        <label for="Age">Age</label>
+        <input type="number"
+        placeholder=""
+        name="Age"
+        id="Age"
+        required
+        min="10"
+        max="100"
+        />
+    </br>
+    </br>
+        <!--Email-->
+        <label for="email">Email</label>
+        <input type="email" name="email" placeholder="Enter your email" id="email" required>
+    </br>
+    </br>
+        <!-- Passowrd -->
+         <label for="password">Password</label>
+         <input type="password" name="password" id="password">
+
+    </br>
+    </br>
+         <!-- Gender -->
+          <label for="gender">Gender</label>
+        <input type="radio" name="gender" id="male" >
+          <label for="male">Male</label>
+          <input type="radio" name="gender" id="female">
+          <label for="female">Female</label>
+          <input type="radio" name="gender" id="others"> 
+          <label for="others">Others</label>
+          <!-- if there is different name then many can be selected -->
+    </br>
+    </br>
+          <!-- Checkbox -->
+           <label for="hobbies">Hobbies</label>
+           <input type="checkbox" name="hobbies" id="singing">
+           <label for="singing">Singing</label>
+           <input type="checkbox" name="hobbies" id="dancing">
+           <label for="dancing">Dancing</label>
+           <input type="checkbox" name="hobbies" id="painting">
+           <label for="painting">Painting</label>
+           <input type="checkbox" name="hobbies" id="trekking">
+           <label for="trekking">Trekking</label>
+    </br>
+    </br>
+        <!--submit button-->
+        <input type="submit" value="Register" />
+
+        <input type="reset" value="Clear" />
+    </form>
+    <!--id match w label for then from the label the input can be focused
+    value attribute fills the value default
+    readonly->cannot be typed in no style change can be focused
+    disabled-> style changed and cannot be focused
+    required-> meaning no empty values accepted
+    -->
+</body>
+</html>
