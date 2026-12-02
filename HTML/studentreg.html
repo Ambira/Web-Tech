@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+    <p>Please fill out the form below to register.</p>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- 1. Personal Information -->
+        <fieldset>
+            <legend><h3>Personal Information</h3></legend>
+
+            <label>First Name:</label>
+            <input type="text" name="first_name" required>
+            <br><br>
+
+            <label>Last Name:</label>
+            <input type="text" name="last_name" required>
+            <br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob" required>
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            <label>Email Address:</label>
+            <input type="email" name="email" required>
+            <br><br>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone" required>
+            <br><br>
+
+            <label>Profile Picture:</label>
+            <input type="file" name="profile_picture" accept="image/*">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- 2. Address Details -->
+        <fieldset>
+            <legend><h3>Address Details</h3></legend>
+
+            <label>Street Address:</label>
+            <input type="text" name="street_address" required>
+            <br><br>
+
+            <label>City:</label>
+            <input type="text" name="city" required>
+            <br><br>
+
+            <label>Postal Code:</label>
+            <input type="text" name="postal_code">
+            <br><br>
+
+            <label>Country:</label>
+            <select name="country" required>
+                <option value="">-- Select Country --</option>
+                <option value="Nepal">Nepal</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">United Kingdom</option>
+                <option value="Australia">Australia</option>
+                <option value="Canada">Canada</option>
+                <option value="Japan">Japan</option>
+                <option value="China">China</option>
+            </select>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- 3. Academic Information -->
+        <fieldset>
+            <legend><h3>Academic Information</h3></legend>
+
+            <label>Faculty Selection:</label>
+            <br>
+            <input type="radio" name="faculty" value="Science"> Science
+            <input type="radio" name="faculty" value="Management"> Management
+            <input type="radio" name="faculty" value="Humanities"> Humanities
+            <input type="radio" name="faculty" value="Education"> Education
+            <br><br>
+
+            <label>Interested Subjects:</label>
+            <br>
+            <input type="checkbox" name="subjects[]" value="Mathematics"> Mathematics
+            <input type="checkbox" name="subjects[]" value="Computer Science"> Computer Science
+            <input type="checkbox" name="subjects[]" value="Physics"> Physics
+            <input type="checkbox" name="subjects[]" value="Economics"> Economics
+            <input type="checkbox" name="subjects[]" value="English"> English
+            <input type="checkbox" name="subjects[]" value="Accountancy"> Accountancy
+            <br><br>
+
+            <label>Preferred Learning Mode:</label>
+            <select name="learning_mode">
+                <option value="">-- Select Learning Mode --</option>
+                <option value="On Campus">On Campus</option>
+                <option value="Online">Online</option>
+                <option value="Hybrid">Hybrid</option>
+            </select>
+            <br><br>
+
+            <label>Expected Admission Month:</label>
+            <input type="month" name="admission_month">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- 4. Additional Information -->
+        <fieldset>
+            <legend><h3>Additional Information</h3></legend>
+
+            <label>Reason for joining the institution:</label>
+            <br>
+            <textarea name="reason" rows="5" cols="40"
+            placeholder="Write your reason here..."></textarea>
+            <br><br>
+
+            <label>How did you hear about the institution?</label>
+            <br>
+            <input type="radio" name="source" value="Social Media"> Social Media
+            <input type="radio" name="source" value="Friends"> Friends
+            <input type="radio" name="source" value="Website"> Website
+            <input type="radio" name="source" value="Newspaper"> Newspaper
+            <input type="radio" name="source" value="Other"> Other
+            <br><br>
+
+            <label>Preferred Interview Time:</label>
+            <input type="time" name="interview_time">
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- 5. Declaration -->
+        <fieldset>
+            <legend><h3>Declaration</h3></legend>
+
+            <input type="checkbox" name="confirmation" required>
+            I confirm that the information provided above is correct.
+            <br><br>
+
+            <input type="checkbox" name="agreement" required>
+            I agree to the terms and conditions.
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Form Buttons -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
