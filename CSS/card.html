@@ -1,0 +1,62 @@
+<!-- components for this
+ background with color
+ a flex idk box like thing with shadows
+ then a circualr shaped picture
+ and big heading as your name
+ then web developer
+ location city country
+ two buttons one called follow and one called messages -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Card</title>
+    <style>
+        /* *{
+        /* background-color:rgb(156, 236, 244) 
+    } */
+    .box{
+            height: 400px;
+            width: 500px;
+            margin: 10px 20px 30px 40px;
+            margin:auto;
+        background-color: aliceblue;
+        color:black;
+        box-shadow: 5px 5px 10px rgb(0, 0, 0);
+        padding-top: 20px;
+        text-align: center;
+        /* display: flex; justify-content: center; align-items: center; */
+    }
+    .follow{
+        background-color:blue;
+        color:white;
+    }
+
+    .message{
+        background-color:white;
+        color:blue;
+        
+    }
+    </style>
+ </head>
+ <body style="background-color: rgb(156, 236, 244)">
+    <div>
+    <div class="box" >
+        <img src="../src/tonrasputin.jpg" alt="TON Dead Again cover" style="width: 200px; height: 200px; border-radius: 50%;" />
+        
+        <div>
+        <h1>Your Name</h1>
+        <p>Web Developer</p>
+        <p>Location City Country</p>
+        </div>
+
+        <div>
+        <button class="follow" style="margin-right: 10px;">Follow</button>
+        <button class="message">Message</button>
+        </div>
+    </div>
+</div>
+ </body>
+ </html>

@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>HTML Tables</title>
+</head>
+
+<body>
+
+    <h2>Information Table</h2>
+
+    <table border="1" style="border-collapse: collapse; justify-content: center;">
+
+        <caption>
+           S. Personal Information
+        </caption>
+
+        <tr>
+            <th>Roll No.</th>
+            <th>Name</th>
+            <th>Address</th>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Ambira</td>
+            <td>Maharajgunj</td>
+        </tr>
+
+        <tr>
+            <td>15</td>
+            <td>Pranisha</td>
+            <td>Maiju Boudha</td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <div style="display: flex;">
+
+        <div style="text-align: center;">
+            <h3>Table Using Colspan</h3>
+
+            <table border="1" style="border-collapse: collapse; text-align: center; margin-right: 20px;">
+                <tr>
+                    <th colspan="3">Student Details</th>
+                </tr>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll No.</th>
+                    <th>Semester</th>
+                </tr>
+                <tr>
+                    <td>Ambira</td>
+                    <td>3</td>
+                    <td>Fifth</td>
+                </tr>
+            </table>
+        </div>
+        <div style="text-align: center;">
+            <h3>Table Using Rowspan</h3>
+
+            <table border="1" style="border-collapse: collapse;">
+                <tr>
+                    <th>Name</th>
+                    <th>Subject</th>
+                </tr>
+                <tr>
+                    <td rowspan="2">Ambira</td>
+                    <td>Web Tech</td>
+                </tr>
+                <tr>
+                    <td>SAD</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

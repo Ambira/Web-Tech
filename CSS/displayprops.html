@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Properties</title>
+
+    <style>
+        .block{
+            height:200px;
+            width:200px;
+            padding:10px;
+            background-color:red;
+            /* display:inline;  */
+            /* here display property is set to inline meaning block becomes inline */
+        }
+
+        .inline{
+            height:200px;
+            width:200px;
+            padding:10px;
+            background-color:green;
+            /* display:block; */
+            /* here display property is set to block meaning inline becomes block */
+        }
+
+        .inline-block{
+            height:200px;
+            width:200px;
+            /* padding:10px; */
+            background-color:blue;
+            color:white;
+            display:inline-block;
+            /* displays like inline but with block-level properties */
+            /* display:none; */
+            /* display none hides the element */
+        }
+
+    </style>
+</head>
+<body>
+    <div class="block">Block Element</div>
+    <!-- <div class="block">Block Element</div>
+    <div class="block">Block Element</div> -->
+
+    <span class="inline">Inline Element</span>
+</br>
+
+    <span class="inline-block">Inline-Block Element</span>
+    <span class="inline-block">Inline-Block Element</span>
+
+</body>
+</html>
+<!-- height weight not for inline lvl element
+ takes full width of parent block elem
+ no vertical margin only horizontal in inline -->
+
+
+
+
+
+
+
+ <!-- 
+
+Like
+
+Dislike
+In HTML, elements are categorized as either block-level or inline. Block-level elements, such as <div> or <p>, take up the full width of their container and start on a new line, while inline elements, like <span> or <a>, do not take up the full width and are displayed on the same line as the surrounding text.
+When it comes to padding, block elements respect height and width properties, allowing for controlled layout. Inline elements, on the other hand, do not have top and bottom margins but do respect padding in all directions. This means that inline elements can have padding applied to them, but they will not affect the height of their parent container.
+For example, a <span> tag will have padding applied to it, but it will not affect the height of the <div> it is contained within. Similarly, a <p> tag will have padding applied to it, but it will not affect the height of the <div> it is contained within.
+Understanding the difference between block and inline elements and how padding works in each context is essential for effective web design and layout. 
+W3School
++1 -->
