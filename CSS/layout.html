@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+
+    <style>
+        .header{
+            height: 100px;
+            background-color: aliceblue;
+            width: 100%
+
+        }
+        .left{
+            height: 500px;
+            background-color: antiquewhite;
+            width: 25%;
+            float: left;
+        }
+        .main{
+            height: 500px;
+            background-color: aqua;
+            width:50%;
+            float: left;
+        }
+        .right{
+            height: 500px;
+            background-color: blueviolet;
+            width: 25%;
+            float: left;
+
+        }
+        .footer{
+            height: 100px;
+            background-color: cadetblue;
+            width: 100%;
+            clear:both;
+            /* in case use of float clear helps make sure to clear all clear left can be used if left is used */
+
+        }
+    </style>
+</head>
+<body>
+    <div class="header"></div>
+    <div class="left"></div>
+    <div class="main"></div>
+    <div class="right"></div>
+    <div class="footer"></div>
+</body>
+</html>
