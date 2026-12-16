@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+
+    <style>
+        *{
+            margin: 0px;
+        }
+        table{
+            border-collapse:collapse;
+        }
+
+        th,td{
+            /* border:1px solid black; */
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+        }
+
+        tr:nth-child(even){
+            background-color: blanchedalmond;
+        }
+
+        tr:nth-child(odd){
+            background-color: rgb(205, 255, 233);
+        }
+
+        td:nth-child(1),td:nth-child(2),td:nth-child(3),td:nth-child(4),td:nth-child(5),td:nth-child(6){
+            background-color: red;
+        }
+
+
+        /* priority bottom to top so nth child odd gets more priority */
+        
+
+        /* for even just use even and for just a single coln use the specified no */
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+        </tr>
+        <tr>
+            <td>John Doe</td>
+            <td>john.doe@gmail.com</td>
+            <td>9811112223</td>
+
+            <tr>
+            <td>Jane Doe</td>
+            <td>jane.doe@gmail.com</td>
+            <td>9811112224</td>
+        </tr>
+
+                <tr>
+            <td>John Doe</td>
+            <td>john.doe@gmail.com</td>
+            <td>9811112223</td>
+
+            <tr>
+            <td>Jane Doe</td>
+            <td>jane.doe@gmail.com</td>
+            <td>9811112224</td>
+        </tr>
+
+                <tr>
+            <td>John Doe</td>
+            <td>john.doe@gmail.com</td>
+            <td>9811112223</td>
+
+            <tr>
+            <td>Jane Doe</td>
+            <td>jane.doe@gmail.com</td>
+            <td>9811112224</td>
+        </tr>
+        </tr>
+    </table>
+</body>
+</html>

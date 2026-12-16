@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive WebDesign</title>
+
+    <style>
+        .box{
+            background-color: aqua;
+            height: 200px;
+        }
+        .box-1{
+            background-color:aquamarine;
+            width: 30%;
+        }
+        .box-2{
+            background-color:blueviolet;
+            width: 30%;
+        }
+        .box-3{
+            background-color:cadetblue;
+            width: 30%;
+        }
+    
+
+        @media screen and (max-width: 600px){
+            .box-1{
+                background-color:rgb(161, 68, 157);
+                width: 100%;
+            }
+            .box-2{
+                background-color:rgb(68, 157, 161);
+                width: 100%;
+            }
+            .box-3{
+                background-color:rgb(161, 68, 157);
+                width: 100%;
+            }
+        }
+        @media screen and (orientation: landscape){
+            .box-1{
+               display: none;
+            }
+            
+        }
+
+        @media screen and (min-width: 600px) and (max-width: 1200px){
+            .box{
+                border-radius:200px;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="box box-1"></div>
+    <div class="box box-2"></div>
+    <div class="box box-3"></div>
+
+</body>
+</html>
